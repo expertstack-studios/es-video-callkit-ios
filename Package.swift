@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VideoCallKit",
-            url: "https://github.com/expertstack-studios/es-video-callkit-ios/releases/download/1.0.0-rc.11/VideoCallKit.xcframework.zip",
-            checksum: "40f2488c31030fcc602c2fa9b70bd06a9bc7535fd44aefa1c55fb98159cc83c6"
+            url: "https://github.com/expertstack-studios/es-video-callkit-ios/releases/download/1.0.0-rc.12/VideoCallKit.xcframework.zip",
+            checksum: "86d95d8863226107550779a6903d3344ecd9d9158e96f5600e1335fc7c880f57"
         )
     ]
 )
